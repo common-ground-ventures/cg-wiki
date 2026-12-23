@@ -269,14 +269,6 @@
     "surface": "RECORD",
     "value": "$1B"
   },
-  "jesse-fowler.usd-2-041-596": {
-    "rows": [
-      "JF-STR-14"
-    ],
-    "subject": "jesse-fowler",
-    "surface": "RECORD",
-    "value": "$2,041,596"
-  },
   "jesse-fowler.usd-220-million": {
     "rows": [
       "JF-STR-21"
@@ -1012,14 +1004,6 @@
     "subject": "tellus",
     "surface": "RECORD",
     "value": "$400M"
-  },
-  "xtrata.usd-2-041-596": {
-    "rows": [
-      "JF-STR-14"
-    ],
-    "subject": "xtrata",
-    "surface": "RECORD",
-    "value": "$2,041,596"
   },
   "xtrata.usd-220-million": {
     "rows": [
