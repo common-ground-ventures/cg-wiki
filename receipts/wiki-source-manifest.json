@@ -41,7 +41,7 @@
     "news/2026-06-02-common-ground-authors-proprietary-generative-engine-optimiza/index.html": "f6c650e8888eb52193c077563ecf05bd2a21d9586fc82ee9effed464dfd7d362",
     "news/2026-06-09-kanopi-architecture-completes-first-phoenix-self-certificati/index.html": "22041714bea13871e253e9f2b831bf6d104fb3d785e305ffd0096a12d42fb579",
     "news/2026-06-29-common-ground-takes-golf-docuseries-drive-for-the-dream-to-m/index.html": "700f5019c9316690fa5ffb1f2deb6e82893d1aeb77b966159e186de229ebeb51",
-    "news/2026-07-01-common-ground-contracted-to-build-kinetic-ml-a-lead-intellig/index.html": "8a624b1f9daab264961aa69467fe547b9fbcf2f7021320014a2f3993bff4d2f0",
+    "news/2026-07-01-common-ground-contracted-to-build-kinetic-ml-a-lead-intellig/index.html": "70ca2646a543ced4e7eb278449cb566dc829df859e621a27fef8d222fe1deeae",
     "news/2026-07-06-common-ground-s-diligence-data-room-fleet-passes-ten-deploym/index.html": "bea53cfe2a8d54d3c00058fadf69003bda980d006bdc70518e3d63c4f5a577b5",
     "news/2026-07-07-l-ef-locks-residential-construction-contract-on-signed-cd-le/index.html": "0cf599327a67ffb6c7df00dedc332ec26364e4a69ab1626d2d1a5fa13e7337f7",
     "news/2026-07-08-common-ground-ships-cascade-ir-investor-materials-that-refre/index.html": "b5e5800c246899ef18a1ccac7a4b115e5e88d9ceb55f54248a866b7e0d85b0a4",
@@ -54,7 +54,7 @@
     "robert-prochnow/index.html": "0c3b209ced6e2d9cd71277655f206ffa197cbc4e8f8c13253bc55e5b47cef41d",
     "robots.txt": "15bd09f74e26030dbf3f85dfd604a5f67b2a3dec6c95831cbc33533d1e6842f1",
     "romulus-entertainment/index.html": "bb8bf0e627ce538007c142f0b204e164685192e60580c5e473a6ade99a5d8ea6",
-    "sitemap.xml": "f6ceac77f33a51f5badcb6cfc2e0ef293b7899920fefb614e3f934015c54a6c8",
+    "sitemap.xml": "952393e3ef85c112082e7c9c3a5eaf4b5dccc04545968c13e45620661634ce1b",
     "stories/a-fifteen-by-forty-foot-mural-that-turned-into-a-four-year-relationshi/index.html": "3caad864125fe3e5245ba0c0b22031a2f2cf6e3ed3700a08ac2960f93d764128",
     "stories/a-gate-that-will-not-let-an-unsourced-claim-out-the-door/index.html": "38d50c36926ae203b22a5b679af6bf783d7d4c08bd35e2c0f544000da99b3104",
     "stories/a-good-answer-to-scope-that-quietly-grew/index.html": "a2814a73c7714dd11ddeeed4278316339b56c750205ad8c7e1e547ffd11a5d58",
@@ -415,6 +415,6 @@
     "xtrata/index.html": "c5bfc0bb4ccdaa0343eb880028d6af06e0cb6bcfe6a5c34a172336e5390e2b40",
     "zen-aegis/index.html": "bf07025935c679db499c74a57c4b08325141ce39dd24fcc87969b91e6967c711"
   },
-  "source_commit": "6329e207c1046aed077838dc53ede73f37bac9a2",
+  "source_commit": "d3dfd0e5354b80f8d277322d949feae2754f6892",
   "source_repo": "common-ground-ventures/wiki-source"
 }
